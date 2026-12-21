@@ -58,9 +58,13 @@ By coincidence, I had already experienced the mechanic I wanted to make.
 
 ## To whoever stumbles across this
 
-I hope someone reads a single line, thinks “I could make that part,” and gives it a go. Even just trading with a past self.
+I rarely check GitHub, so it might be a long time before I see your message. If you read a line and think “I could make that part,” **go for it. No need to wait for a reply.**
 
-This repository contains writing only. No build, code, assets, servers or release date. No required engine or AI. Fork it, write a story, build independently or make a commercial adaptation. When reusing the text, credit the work, link [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate changes. [Examples and participation](CONTRIBUTING.md). You needn’t wait for me to start.
+I’ve put everything I could think of here. I’ll leave it there without waiting to see who reads it or what they try. Choosing to walk away without finding out what happens next is its own kind of IF.
+
+Maybe one day I’ll find this tavern tucked away in a corner of my memory and drop by again.
+
+This repository contains writing only. No build, code, assets, servers or release date. No required engine or AI. You could take just one idea, like trading with a past self. Fork it, write a story, build independently or make a commercial adaptation. When reusing the text, credit the work, link [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate changes. [Examples and participation](CONTRIBUTING.md).
 
 ---
 
