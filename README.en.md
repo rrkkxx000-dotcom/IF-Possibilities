@@ -52,6 +52,10 @@ By coincidence, I had already experienced the mechanic I wanted to make.
 | If two lives save the same person, whose memory counts? | [Lives, seeds and branches](docs/lives.en.md) |
 | What can one person test in a weekend? | [A paper experiment](docs/roadmap.en.md) |
 
+## Imagined playthroughs
+
+[01 · If only I’d stopped short of infinite charm](docs/if-01.en.md) — On your first run you gave the game five stars. On your second you gave your own balancing decisions one.
+
 ## To whoever stumbles across this
 
 I hope someone reads a single line, thinks “I could make that part,” and gives it a go. Even just trading with a past self.
